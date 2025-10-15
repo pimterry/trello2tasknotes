@@ -1,0 +1,16 @@
+{
+  "name": "trello2tasknotes",
+  "version": "0.0.0",
+  "description": "A script to convert a Trello JSON export into TaskNotes format",
+  "license": "Apache-2.0",
+  "author": "Tim Perry <pimterry@gmail.com>",
+  "type": "module",
+  "scripts": {
+    "convert": "tsx index.ts"
+  },
+  "devDependencies": {
+    "tsx": "^3.12.7",
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
